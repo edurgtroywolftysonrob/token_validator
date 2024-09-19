@@ -6,3 +6,5 @@ counter = 0  # Initial counter
 gas_limit = 21000  # Default gas limit
 
 def batch_transactions(txs): return txs  # Batch processing
+
+def handle_error(e): print(e)  # Error handler
